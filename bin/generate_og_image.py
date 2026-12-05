@@ -14,7 +14,7 @@ project_root = Path(__file__).parent.parent
 # Configuration for Markview
 CONFIG = {
     "author": "Pankaj Kumar",
-    "site": "pankajkumar.xyz",
+    "site": "pankaj.xyz",
     "width": 1200,
     "height": 630,
     "padding": 50,
@@ -199,7 +199,7 @@ def generate_image(title: str, description: str, out_path: Path, fonts):
             y += text_height(line, desc_font) + 10
 
     y += 16
-    project_url = "markview.pankajkumar.xyz"
+    project_url = "markview.pankaj.xyz"
     bbox = draw.textbbox((0, 0), project_url, font=fonts["url"])
     line_x = (width - (bbox[2] - bbox[0])) / 2
     draw.text((line_x, y), project_url, fill=CONFIG["url_color"], font=fonts["url"])
