@@ -5,4 +5,4 @@ Disallow: /elasticlunr.min.js
 # Prevent crawling of infinite ?url= parameter space
 Disallow: /*?url=
 
-Sitemap: https://markview.pankajkumar.xyz/sitemap.xml
+Sitemap: https://markview.pankaj.xyz/sitemap.xml

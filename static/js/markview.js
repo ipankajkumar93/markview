@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ── URL ?url= Parameter (“shareable links”) ─────────────────────────────
-    // e.g. markview.pankajkumar.xyz/?url=https://raw.githubusercontent.com/...
+    // e.g. markview.pankaj.xyz/?url=https://raw.githubusercontent.com/...
     const urlParam = new URLSearchParams(window.location.search).get('url');
     if (urlParam) setTimeout(() => loadFromUrl(urlParam), 0);
 

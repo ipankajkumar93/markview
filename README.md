@@ -1,6 +1,6 @@
 # Markview
 
-**[markview.pankajkumar.xyz](https://markview.pankajkumar.xyz)**
+**[markview.pankaj.xyz](https://markview.pankaj.xyz)**
 
 A beautiful, lightning-fast, fully client-side Markdown viewer. Drop in any `.md` file or paste a URL to instantly preview it with premium typography, a dynamic sticky Table of Contents, and pixel-perfect syntax highlighting.
 
